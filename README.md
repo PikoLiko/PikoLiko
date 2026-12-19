@@ -1,1 +1,1 @@
-![banner](./banner.jpeg)
+![banner](banner.jpeg)
